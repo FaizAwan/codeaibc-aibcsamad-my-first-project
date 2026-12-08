@@ -1,2 +1,5 @@
-# codeaibc-aibcsamad-my-first-project
-My first project by Aibc Samad
+# My first project
+
+Built by **Aibc Samad** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/aibcsamad/my-first-project/

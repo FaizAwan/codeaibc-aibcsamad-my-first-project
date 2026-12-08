@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mobile Wallet | Prototype</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="app">
+
+    <!-- ========== SIDEBAR (desktop) ========== -->
+    <aside class="sidebar">
+      <a href="#dashboard" class="brand">
+        <span class="brand-logo">MW</span>
+        <span class="brand-name">Mobile Wallet</span>
+      </a>
+
+      <nav class="side-nav">
+        <a href="#dashboard" class="nav-link active">
+          <span class="nav-icon">🏠</span> Dashboard
+        </a>
+        <a href="#transactions" class="nav-link">
+          <span class="nav-icon">🧾</span> Transactions
+        </a>
+        <a href="#profile" class="nav-link">
+          <span class="nav-icon">👤</span> My Profile
+        </a>
+        <a href="#payment-methods" class="nav-link">
+          <span class="nav-icon">💳</span> Payment Methods
+        </a>
+        <a href="#notifications" class="nav-link">
+          <span class="nav-icon">🔔</span> Notifications
+        </a>
+        <a href="#security" class="nav-link">
+          <span class="nav-icon">🛡️</span> Security
+        </a>
+        <a href="#settings" class="nav-link">
+          <span class="nav-icon">⚙️</span> Settings
+        </a>
+        <a href="#help" class="nav-link">
+          <span class="nav-icon">💬</span> Help &amp; Support
+        </a>
+      </nav>
+
+      <div class="side-promo">
+        <p class="side-promo-title">Refer &amp; Earn</p>
+        <p class="side-promo-text">Invite friends and earn rewards on every first transfer.</p>
+        <span class="side-promo-tag">Demo offer</span>
+      </div>
+
+      <p class="sidebar-foot">Prototype build · Fictional data</p>
+    </aside>
+
+    <!-- ========== MAIN ========== -->
+    <main class="main">
+
+      <!-- Top bar (mobile compact + desktop header) -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <span class="brand-logo small">MW</span>
+          <div>
+            <p class="greeting">Welcome Back!</p>
+            <p class="user-line">Ayesha Khan</p>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <a href="#notifications" class="icon-btn" aria-label="Notifications">
+            🔔<span class="dot"></span>
+          </a>
+          <a href="#profile" class="avatar" aria-label="My profile">AK</a>
+        </div>
+      </header>
+
+      <div class="prototype-banner">
+        Prototype interface. Balances, transactions and payments are sample data only.
+      </div>
+
+      <div class="content-grid">
+
+        <!-- Left column -->
+        <div class="col-main">
+
+          <!-- Welcome banner -->
+          <section class="welcome-banner" id="dashboard">
+            <div>
+              <h1>Welcome Back, Ayesha!</h1>
+              <p>Your money, managed beautifully. Send, receive and pay bills in seconds.</p>
+            </div>
+            <span class="banner-art" aria-hidden="true">✨</span>
+          </section>
+
+          <!-- Balance card -->
+          <section class="balance-card">
+            <div class="balance-top">
+              <div>
+                <p class="label">Available Balance</p>
+                <h2 class="balance-amount">PKR 125,840<span>.50</span></h2>
+              </div>
+              <span class="chip" aria-hidden="true"></span>
+            </div>
+            <div class="balance-bottom">
+              <div>
+                <p class="label">Account Number</p>
+                <p class="acc-number">0300 •••• 4821</p>
+              </div>
+              <div class="verified">Verified ✓</div>
+            </div>
+          </section>
+
+          <!-- Primary action buttons -->
+          <section class="primary-actions">
+            <button class="action-btn" type="button">
+              <span class="ab-icon">＋</span>
+              <span>Add Money</span>
+            </button>
+            <button class="action-btn" type="button">
+              <span class="ab-icon">➤</span>
+              <span>Send Money</span>
+            </button>
+            <button class="action-btn" type="button">
+              <span class="ab-icon">⇩</span>
+              <span>Withdraw</span>
+            </button>
+            <a href="#transactions" class="action-btn">
+              <span class="ab-icon">☰</span>
+              <span>History</span>
+            </a>
+          </section>
+
+          <!-- Quick actions -->
+          <section class="card" id="quick-actions">
+            <div class="card-head">
+              <h3>Quick Actions</h3>
+              <span class="muted">Demo only</span>
+            </div>
+            <div class="quick-grid">
+              <div class="qa-card">
+                <span class="qa-icon">➤</span>
+                <span class="qa-name">Send Money</span>
+              </div>
+              <div class="qa-card">
+                <span class="qa-icon">⇣</span>
+                <span class="qa-name">Receive Money</span>
+              </div>
+              <div class="qa-card">
+                <span class="qa-icon">📱</span>
+                <span class="qa-name">Mobile Load</span>
+              </div>
+              <div class="qa-card">
+                <span class="qa-icon">🧾</span>
+                <span class="qa-name">Pay Bills</span>
+              </div>
+              <div class="qa-card">
+                <span class="qa-icon">🏦</span>
+                <span class="qa-name">Bank Transfer</span>
+              </div>
+              <div class="qa-card">
+                <span class="qa-icon">▦</span>
+                <span class="qa-name">QR Payment</span>
+              </div>
+              <div class="qa-card">
+                <span class="qa-icon">⚡</span>
+                <span class="qa-name">Electricity Bills</span>
+              </div>
+              <div class="qa-card">
+                <span class="qa-icon">🌐</span>
+                <span class="qa-name">Internet Bills</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- Transaction history -->
+          <section class="card" id="transactions">
+            <div class="card-head">
+              <h3>Recent Transactions</h3>
+              <span class="pill-link">View all</span>
+            </div>
+
+            <!-- Desktop table -->
+            <div class="table-wrap">
+              <table class="tx-table">
+                <thead>
+                  <tr>
+                    <th>Transaction ID</th>
+                    <th>Recipient</th>
+                    <th>Date</th>
+                    <th>Type</th>
+                    <th>Amount</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="mono">TXN-88412</td>
+                    <td>Hassan Ali</td>
+                    <td>12 Jun 2025</td>
+                    <td><span class="type in">Incoming</span></td>
+                    <td class="amt in-amt">+ PKR 5,000</td>
+                    <td><span class="status ok">Success</span></td>
+                  </tr>
+                  <tr>
+                    <td class="mono">TXN-88407</td>
+                    <td>Electricity Bill (LESCO)</td>
+                    <td>11 Jun 2025</td>
+                    <td><span class="type out">Outgoing</span></td>
+                    <td class="amt out-amt">- PKR 3,260</td>
+                    <td><span class="status ok">Success</span></td>
+                  </tr>
+                  <tr>
+                    <td class="mono">TXN-88399</td>
+                    <td>Sara Ahmed</td>
+                    <td>10 Jun 2025</td>
+                    <td><span class="type out">Outgoing</span></td>
+                    <td class="amt out-amt">- PKR 1,200</td>
+                    <td><span class="status pending">Pending</span></td>
+                  </tr>
+                  <tr>
+                    <td class="mono">TXN-88370</td>
+                    <td>Salary - Nova Tech</td>
+                    <td>09 Jun 2025</td>
+                    <td><span class="type in">Incoming</span></td>
+                    <td class="amt in-amt">+ PKR 85,000</td>
+                    <td><span class="status ok">Success</span></td>
+                  </tr>
+                  <tr>
+                    <td class="mono">TXN-88342</td>
+                    <td>Jazz Mobile Load</td>
+                    <td>07 Jun 2025</td>
+                    <td><span class="type out">Outgoing</span></td>
+                    <td class="amt out-amt">- PKR 500</td>
+                    <td><span class="status ok">Success</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <!-- Mobile list -->
+            <ul class="tx-list">
+              <li class="tx-item">
+                <span class="tx-avatar in">HA</span>
+                <div class="tx-info">
+                  <p class="tx-name">Hassan Ali</p>
+                  <p class="tx-meta mono">TXN-88412 · 12 Jun 2025</p>
+                </div>
+                <div class="tx-right">
+                  <p class="amt in-amt">+ PKR 5,000</p>
+                  <span class="status ok">Success</span>
+                </div>
+              </li>
+              <li class="tx-item">
+                <span class="tx-avatar out">LE</span>
+                <div class="tx-info">
+                  <p class="tx-name">Electricity Bill (LESCO)</p>
+                  <p class="tx-meta mono">TXN-88407 · 11 Jun 2025</p>
+                </div>
+                <div class="tx-right">
+                  <p class="amt out-amt">- PKR 3,260</p>
+                  <span class="status ok">Success</span>
+                </div>
+              </li>
+              <li class="tx-item">
+                <span class="tx-avatar out">SA</span>
+                <div class="tx-info">
+                  <p class="tx-name">Sara Ahmed</p>
+                  <p class="tx-meta mono">TXN-88399 · 10 Jun 2025</p>
+                </div>
+                <div class="tx-right">
+                  <p class="amt out-amt">- PKR 1,200</p>
+                  <span class="status pending">Pending</span>
+                </div>
+              </li>
+              <li class="tx-item">
+                <span class="tx-avatar in">NT</span>
+                <div class="tx-info">
+                  <p class="tx-name">Salary - Nova Tech</p>
+                  <p class="tx-meta mono">TXN-88370 · 09 Jun 2025</p>
+                </div>
+                <div class="tx-right">
+                  <p class="amt in-amt">+ PKR 85,000</p>
+                  <span class="status ok">Success</span>
+                </div>
+              </li>
+            </ul>
+          </section>
+
+          <!-- Empty state -->
+          <section class="card empty-card">
+            <span class="empty-icon" aria-hidden="true">📭</span>
+            <h3>No scheduled payments</h3>
+            <p class="muted">When you schedule a bill payment, it will appear here.</p>
+            <span class="empty-btn">Schedule a Payment (demo)</span>
+          </section>
+
+          <!-- Profile -->
+          <section class="card" id="profile">
+            <div class="card-head"><h3>My Profile</h3><span class="muted">Fictional data</span></div>
+            <div class="profile-row">
+              <span class="avatar big">AK</span>
+              <div class="profile-info">
+                <p class="profile-name">Ayesha Khan</p>
+                <p class="muted">ayesha.khan@example.com</p>
+                <p class="muted">+92 300 0000000 (sample)</p>
+              </div>
+            </div>
+            <div class="info-grid">
+              <div class="info-item"><span>Member since</span><strong>March 2023</strong></div>
+              <div class="info-item"><span>Account tier</span><strong>Gold</strong></div>
+              <div class="info-item"><span>Country</span><strong>Pakistan</strong></div>
+              <div class="info-item"><span>Language</span><strong>English</strong></div>
+            </div>
+          </section>
+
+          <!-- Payment methods -->
+          <section class="card" id="payment-methods">
+            <div class="card-head"><h3>Payment Methods</h3><span class="muted">Sample cards</span></div>
+            <div class="method-list">
+              <div class="method">
+                <span class="method-icon">💳</span>
+                <div class="method-info">
+                  <p class="method-name">Visa •••• 4821</p>
+                  <p class="muted">Expires 08/28</p>
+                </div>
+                <span class="status ok">Default</span>
+              </div>
+              <div class="method">
+                <span class="method-icon">🏦</span>
+                <div class="method-info">
+                  <p class="method-name">Bank Account •••• 0093</p>
+                  <p class="muted">Linked for transfers</p>
+                </div>
+                <span class="status pending">Review</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- Security -->
+          <section class="card security-card" id="security">
+            <div class="card-head"><h3>Security Settings</h3></div>
+            <ul class="toggle-list">
+              <li><span>Two-factor authentication</span><span class="toggle on"></span></li>
+              <li><span>Biometric login</span><span class="toggle on"></span></li>
+              <li><span>Transaction alerts</span><span class="toggle on"></span></li>
+              <li><span>Login notifications</span><span class="toggle"></span></li>
+            </ul>
+            <div class="protect-card">
+              <span class="protect-icon">🛡️</span>
+              <div>
+                <p class="protect-title">You are protected</p>
+                <p class="muted">Your wallet uses encrypted sessions and fraud monitoring. Never share your PIN or OTP.</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- Settings -->
+          <section class="card" id="settings">
+            <div class="card-head"><h3>Account Settings</h3></div>
+            <ul class="toggle-list">
+              <li><span>Dark mode (coming soon)</span><span class="toggle"></span></li>
+              <li><span>Email statements</span><span class="toggle on"></span></li>
+              <li><span>Show balance on home</span><span class="toggle on"></span></li>
+            </ul>
+          </section>
+
+          <!-- Help -->
+          <section class="card" id="help">
+            <div class="card-head"><h3>Help &amp; Support</h3></div>
+            <div class="help-grid">
+              <div class="help-item">
+                <span class="help-icon">📘</span>
+                <p>FAQs</p>
+              </div>
+              <div class="help-item">
+                <span class="help-icon">💬</span>
+                <p>Live Chat</p>
+              </div>
+              <div class="help-item">
+                <span class="help-icon">📞</span>
+                <p>Call Support</p>
+              </div>
+              <div class="help-item">
+                <span class="help-icon">✉️</span>
+                <p>Email Us</p>
+              </div>
+            </div>
+          </section>
+
+        </div>
+
+        <!-- Right column: notifications & promo -->
+        <aside class="col-side" id="notifications">
+          <section class="card">
+            <div class="card-head"><h3>Notifications</h3><span class="badge">3 new</span></div>
+            <ul class="notif-list">
+              <li class="notif">
+                <span class="notif-dot ok"></span>
+                <div>
+                  <p class="notif-title">Money received</p>
+                  <p class="muted">PKR 5,000 from Hassan Ali</p>
+                  <span class="notif-time">2h ago</span>
+                </div>
+              </li>
+              <li class="notif">
+                <span class="notif-dot warn"></span>
+                <div>
+                  <p class="notif-title">Payment pending</p>
+                  <p class="muted">Transfer to Sara Ahmed is processing</p>
+                  <span class="notif-time">1d ago</span>
+                </div>
+              </li>
+              <li class="notif">
+                <span class="notif-dot info"></span>
+                <div>
+                  <p class="notif-title">Bill reminder</p>
+                  <p class="muted">LESCO bill due in 5 days (sample)</p>
+                  <span class="notif-time">2d ago</span>
+                </div>
+              </li>
+            </ul>
+          </section>
+
+          <section class="promo-card">
+            <span class="promo-tag">Limited offer</span>
+            <h3>Earn 2% Cashback</h3>
+            <p>On all mobile load and bill payments this month. Demo promotion only.</p>
+            <span class="promo-btn">Learn More</span>
+          </section>
+
+          <section class="security-mini">
+            <span class="security-mini-icon">🔒</span>
+            <div>
+              <p class="notif-title">Bank-grade protection</p>
+              <p class="muted">Sessions are encrypted and your PIN is never stored on this device.</p>
+            </div>
+          </section>
+
+          <section class="card" id="notifications-extra">
+            <div class="card-head"><h3>Quick Stats</h3></div>
+            <div class="stat-row"><span>This month in</span><strong class="in-amt">PKR 90,000</strong></div>
+            <div class="stat-row"><span>This month out</span><strong class="out-amt">PKR 6,960</strong></div>
+            <div class="stat-row"><span>Saved this month</span><strong>PKR 2,400</strong></div>
+          </section>
+        </aside>
+
+      </div>
+
+      <footer class="footer">
+        <p>Mobile Wallet · Prototype frontend (HTML &amp; CSS only) · All data is fictional.</p>
+      </footer>
+
+    </main>
+
+    <!-- ========== BOTTOM NAV (mobile) ========== -->
+    <nav class="bottom-nav">
+      <a href="#dashboard" class="bn-item active"><span>🏠</span>Home</a>
+      <a href="#quick-actions" class="bn-item"><span>⚡</span>Actions</a>
+      <a href="#transactions" class="bn-item"><span>🧾</span>History</a>
+      <a href="#payment-methods" class="bn-item"><span>💳</span>Cards</a>
+      <a href="#profile" class="bn-item"><span>👤</span>Profile</a>
+    </nav>
+
+  </div>
+
+</body>
+</html>
